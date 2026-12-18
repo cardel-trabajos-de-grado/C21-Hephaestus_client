@@ -14,7 +14,7 @@ Interfaz web de Hephaestus, el generador de flujos de CI/CD para GitHub Actions.
 
 ## De qué trata
 
-El trabajo automatiza la escritura de flujos de CI/CD para pequeñas y medianas empresas. En esta aplicación el usuario llena un formulario, recibe el archivo YAML con su documentación y consulta los archivos que generó antes. La generación ocurre en el servidor, cuyo README explica las plantillas y la API.
+El trabajo automatiza la escritura de flujos de CI/CD para pequeñas y medianas empresas. En esta aplicación el usuario llena un formulario, recibe el archivo YAML con su documentación y consulta los archivos que generó antes. La generación ocurre en el servidor, cuyo README explica las plantillas, la API y los resultados de la evaluación.
 
 ## Cómo funciona
 
@@ -64,7 +64,7 @@ yarn dev
 ## Limitaciones
 
 - Aunque se puede entrar a `/generate` sin iniciar sesión, la página no envía la petición si falta el token.
-- El formulario ofrece SonarQube como análisis estático, pero la petición que define el servidor no tiene ese campo y el YAML no lo incluye.
+- El formulario ofrece SonarQube como análisis estático, y el documento del trabajo lo describe como parte del flujo. La petición que define el servidor no tiene ese campo y el YAML no lo incluye.
 - La única prueba es la del componente `Welcome` de la plantilla.
 
 ## Licencia
