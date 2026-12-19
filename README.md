@@ -11,6 +11,7 @@ Interfaz web de Hephaestus, el generador de flujos de CI/CD para GitHub Actions.
 | Año | 2025 |
 | Repositorios del trabajo | [C21-Hephaestus_client](https://github.com/cardel-trabajos-de-grado/C21-Hephaestus_client) (interfaz web), [C21-Hephaestus](https://github.com/cardel-trabajos-de-grado/C21-Hephaestus) (servidor) |
 | Repositorio original | [JuanFelipeJaramillo20/Hephaestus_client](https://github.com/JuanFelipeJaramillo20/Hephaestus_client) |
+| Versión en línea | https://cardel-trabajos-de-grado.github.io/C21-hephaestus-web/ |
 
 ## De qué trata
 
